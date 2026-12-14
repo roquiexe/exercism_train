@@ -1,1 +1,1 @@
-# exercism_train
+repo destinated for exercism tasks
